@@ -1,0 +1,105 @@
+.table-div {
+  width: 100%;
+  padding: 20px;
+  overflow-x: auto; /* horizontal scroll if table overflows */
+}
+
+.h1-table {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.table th,
+.table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+.table th {
+  background: #f4f4f4;
+  font-weight: bold;
+}
+
+.table tr:hover {
+  background: #f9f9f9;
+}
+
+.table-data button {
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  background: transparent; /* no background color */
+  color: #333;
+  margin-right: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.table-data button:hover {
+  background: #f1f1f1;
+  color: #000;
+}
+
+/* 📱 Responsive design */
+@media (max-width: 1024px) {
+  .table th,
+  .table td {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .table th,
+  .table td {
+    padding: 8px;
+    font-size: 0.85rem;
+  }
+
+  .h1-table {
+    font-size: 1.5rem;
+  }
+
+  .table-data button {
+    padding: 3px 6px;
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .h1-table {
+    font-size: 1.2rem;
+  }
+
+  .table th,
+  .table td {
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+
+  .table-data button {
+    padding: 2px 5px;
+    font-size: 0.65rem;
+  }
+}

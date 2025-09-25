@@ -1,0 +1,38 @@
+.homepage-div{
+ 
+  
+  background-color: aqua;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 100vh;
+        color: rgb(79, 73, 63);
+        padding: 45px;
+        background-blend-mode: multiply;
+  position: absolute;
+  top: 0px;
+  bottom: 0px;
+  left: 0px;
+  right: 0px;
+}
+ .react-assign{
+     text-align: center; 
+     margin-top: 200px;
+     font-size: 65px;
+     font-family: Arial, Helvetica, sans-serif;
+     color:blanchedalmond;
+ }
+
+.react-to-proceed{
+     margin-top: 7px;
+      text-align: center;
+      font-size: 40px; 
+      font-family: sans-serif;
+      color: wheat;
+     }
+     .signup-button{
+ border: 10px;
+font-size: 30px;
+color: green; 
+
+     }

@@ -1,0 +1,127 @@
+.login-background {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; /* Padding for small screens */
+}
+
+.login-box {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  width: 350px;
+  max-width: 100%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.password {
+  position: relative;
+}
+
+.eye-toggle {
+  position: absolute;
+  right: 10px;
+  top: 34px;
+  cursor: pointer;
+}
+
+.eye-icon {
+  width: 20px;
+  height: 20px;
+  color: #555;
+}
+
+button {
+  width: 100%;
+  background: #2575fc;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #1a5fd8;
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* 📱 Mobile screens */
+@media (max-width: 480px) {
+  .login-box {
+    padding: 20px;
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  input, button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .eye-icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* 📏 Tablet screens */
+@media (min-width: 481px) and (max-width: 768px) {
+  .login-box {
+    width: 400px;
+    padding: 25px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+
+/* 🖥️ Large screens */
+@media (min-width: 1024px) {
+  .login-box {
+    width: 380px;
+  }
+}
